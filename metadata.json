@@ -1,0 +1,8 @@
+{
+  "name": "Lorena's Golden 50th — Luxury Digital Invitation",
+  "description": "You are invited to celebrate Lorena's 50th Birthday Celebration on December 23, 2026, at 2:00 PM at A.G. Private Pool and Pavilion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

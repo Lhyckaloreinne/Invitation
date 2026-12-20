@@ -1,0 +1,131 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FAF7F0;
+  --color-soft-cream: #F5F0E7;
+  --color-champagne: #D4B477;
+  --color-antique-gold: #B08B4F;
+  --color-rich-gold: #B08B4F;
+  --color-pale-gold: #E8D5AD;
+  --color-light-gold: #E8D5AD;
+  --color-warm-beige: #EDE3D3;
+  --color-taupe: #8B7B68;
+  --color-dark-brown: #514536;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Montserrat", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-script: "Great Vibes", cursive;
+}
+
+@layer base {
+  html {
+    background-color: #FAF7F0;
+    color: #514536;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+    -webkit-tap-highlight-color: rgba(212, 180, 119, 0.2);
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: #FAF7F0;
+    color: #514536;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+/* Understated luxury stationery gradients & fine cotton-paper fiber depth */
+.section-ivory-champagne {
+  background-color: #FAF7F0;
+  background-image:
+    radial-gradient(ellipse 68% 52% at 50% 45%, rgba(232, 213, 173, 0.26) 0%, rgba(250, 247, 240, 0) 70%),
+    linear-gradient(180deg, #FAF7F0 0%, #F8F3EA 52%, #FAF7F0 100%);
+}
+
+.section-ivory-to-cream {
+  background-color: #F5F0E7;
+  background-image:
+    radial-gradient(ellipse 58% 50% at 32% 48%, rgba(232, 213, 173, 0.28) 0%, transparent 72%),
+    radial-gradient(ellipse 55% 45% at 80% 75%, rgba(237, 227, 211, 0.55) 0%, transparent 70%),
+    linear-gradient(180deg, #FAF7F0 0%, #F5F0E7 18%, #F3ECE0 84%, #FAF7F0 100%);
+}
+
+.section-cream-to-beige {
+  background-color: #F3ECE0;
+  background-image:
+    radial-gradient(ellipse 65% 58% at 50% 50%, rgba(250, 247, 240, 0.72) 0%, transparent 72%),
+    linear-gradient(180deg, #FAF7F0 0%, #F4EDE1 16%, #EFE6D8 52%, #F4EDE1 86%, #FAF7F0 100%);
+}
+
+.section-beige-to-ivory {
+  background-color: #EFE6D7;
+  background-image:
+    radial-gradient(ellipse 62% 48% at 50% 34%, rgba(250, 247, 240, 0.6) 0%, transparent 70%),
+    linear-gradient(180deg, #FAF7F0 0%, #EFE6D7 14%, #EDE3D3 55%, #F4EDE2 86%, #FAF7F0 100%);
+}
+
+.section-closing-suite {
+  background-color: #FAF7F0;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% 40%, rgba(232, 213, 173, 0.24) 0%, transparent 70%),
+    linear-gradient(180deg, #FAF7F0 0%, #F8F3E9 65%, #F2E9DA 100%);
+}
+
+/* Tactile fine cotton-paper subtle texture */
+.paper-texture {
+  background-image:
+    radial-gradient(circle at 20% 15%, rgba(232, 213, 173, 0.14) 0%, transparent 52%),
+    radial-gradient(circle at 82% 85%, rgba(212, 180, 119, 0.1) 0%, transparent 48%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.025'/%3E%3C/svg%3E");
+}
+
+/* Subtle metallic champagne-gold foil typography treatment */
+.gold-foil-text {
+  background-image: linear-gradient(
+    145deg,
+    #8F6C36 0%,
+    #C9A668 24%,
+    #EBDAB6 44%,
+    #C6A264 62%,
+    #9C783E 82%,
+    #D8BC84 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 1px 1px rgba(81, 69, 54, 0.13));
+}
+
+.gold-hairline {
+  background-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(212, 180, 119, 0.35) 15%,
+    rgba(176, 139, 79, 0.78) 50%,
+    rgba(212, 180, 119, 0.35) 85%,
+    transparent 100%
+  );
+}
+
+/* Soft natural depth for alpha-transparent watercolor floral PNGs (no white boxes) */
+.watercolor-floral-png {
+  filter: drop-shadow(0 6px 14px rgba(81, 69, 54, 0.055));
+}
+
+.envelope-perspective {
+  perspective: 1400px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
