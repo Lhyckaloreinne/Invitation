@@ -48,7 +48,7 @@ export function CelebrantSection({ revealKey }: CelebrantSectionProps) {
           </p>
           <p className="mt-1.5 font-serif text-3xl sm:text-4xl md:text-[2.75rem] font-normal tracking-[0.1em] text-[#514536]">
             <span className="font-script text-[2.65rem] sm:text-[3.5rem] md:text-[3.9rem] tracking-normal text-[#B08B4F] mr-2">
-              Lorena
+              Loren
             </span>
             <span className="uppercase">Turns 50</span>
           </p>
@@ -131,7 +131,7 @@ export function CelebrantSection({ revealKey }: CelebrantSectionProps) {
                 {/* Understated replaceable portrait caption inside the mat margin */}
                 {CELEBRANT_PORTRAIT.isTemporaryPlaceholder && (
                   <p className="pt-3 pb-0.5 text-center font-serif italic text-xs sm:text-sm text-[#8B7B68]">
-                    Featured Portrait · Lorena’s Golden 50th
+                    Featured Portrait · Loren’s Golden 50th
                   </p>
                 )}
               </div>
@@ -181,7 +181,7 @@ export function CelebrantSection({ revealKey }: CelebrantSectionProps) {
               transition={{ duration: 0.9, delay: 0.36, ease: easeLuxury }}
               className="mt-2 font-script text-[4.5rem] sm:text-[5.75rem] md:text-[6.35rem] font-normal leading-[1.02] text-[#514536] pr-2"
             >
-              Lorena
+              Loren
             </motion.h2>
 
             {/* Subtle editorial milestone sub-caption */}
@@ -192,7 +192,7 @@ export function CelebrantSection({ revealKey }: CelebrantSectionProps) {
               transition={{ duration: 0.75, delay: 0.44, ease: easeLuxury }}
               className="mt-1 font-serif italic text-xl sm:text-2xl text-[#8B7B68] tracking-[0.03em]"
             >
-              Fifty Luminous Years
+              A Decades of Grace and Blessings
             </motion.p>
 
             {/* Enhanced Luxury Stationery Event Details Card */}
