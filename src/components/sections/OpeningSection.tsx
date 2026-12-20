@@ -407,7 +407,7 @@ export function OpeningSection({ onExploreInvitation }: OpeningSectionProps) {
                   transition={{ duration: 0.7, delay: 0.24, ease: easeLuxury }}
                   className="mt-2 font-sans text-[10px] sm:text-xs font-medium tracking-[0.3em] uppercase text-[#B08B4F]"
                 >
-                  WITH GREAT JOY AND GRATITUDE
+                  THANKFUL, GRATEFUL AND BLESSED
                 </motion.p>
 
                 <motion.h1
@@ -443,7 +443,7 @@ export function OpeningSection({ onExploreInvitation }: OpeningSectionProps) {
                   transition={{ duration: 0.7, delay: 0.6 }}
                   className="mt-2 font-script text-3xl sm:text-4xl text-[#B08B4F]"
                 >
-                  Lorena’s 50th
+                  Loren’s 50th
                 </motion.p>
 
                 <motion.div
