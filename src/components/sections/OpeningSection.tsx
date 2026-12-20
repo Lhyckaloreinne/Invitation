@@ -196,7 +196,7 @@ export function OpeningSection({ onExploreInvitation }: OpeningSectionProps) {
                 transition={{ duration: 0.8, delay: 0.22, ease: easeLuxury }}
                 className="mt-1 font-script text-4xl sm:text-5xl text-[#514536] leading-tight"
               >
-                Lorena’s 50th Birthday
+                Loren’s 50th Birthday
               </motion.p>
 
               {/* Interactive Luxury Ivory Envelope */}
@@ -204,7 +204,7 @@ export function OpeningSection({ onExploreInvitation }: OpeningSectionProps) {
                 <button
                   type="button"
                   onClick={handleOpenEnvelope}
-                  aria-label="Tap to open Lorena's 50th birthday invitation envelope"
+                  aria-label="Tap to open Loren's 50th birthday invitation envelope"
                   className="group relative block w-full aspect-[1.46/1] text-left cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B08B4F] focus-visible:ring-offset-4 focus-visible:ring-offset-[#FAF7F0]"
                 >
                   {/* Envelope Back Pocket & Transparent Floral Liner */}
@@ -239,7 +239,7 @@ export function OpeningSection({ onExploreInvitation }: OpeningSectionProps) {
                       50
                     </span>
                     <span className="mt-1.5 font-sans text-[8px] sm:text-[9px] tracking-[0.26em] uppercase text-[#B08B4F]">
-                      WITH GREAT JOY AND GRATITUDE
+                      THANKFUL, GRATEFUL AND BLESSED
                     </span>
                     <span className="mt-1 font-serif text-base sm:text-xl tracking-[0.1em] text-[#514536]">
                       YOU ARE INVITED
